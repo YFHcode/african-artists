@@ -29,11 +29,12 @@ export interface PageMetaInput {
     shareCard?: boolean;
 }
 
-/** Every edition of a page, plus x-default (English, which every page has), as absolute URLs. */
+/** Every edition of a page, plus x-default (the English edition), as absolute URLs. */
 export function alternateUrls(path: string, locales: readonly Locale[] = LOCALES): Record<string, string> {
     const languages: Record<string, string> = {};
     for (const locale of locales) languages[LOCALE_INFO[locale].lang] = absoluteUrl(localePath(locale, path));
-    languages['x-default'] = absoluteUrl(localePath(DEFAULT_LOCALE, path));
+    // x-default is the English edition, so only when English is in the cluster.
+    if (locales.includes(DEFAULT_LOCALE)) languages['x-default'] = absoluteUrl(localePath(DEFAULT_LOCALE, path));
     return languages;
 }
 

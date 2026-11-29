@@ -1,4 +1,4 @@
-import { CATALOG, COLLECTIONS, entryPath } from '@/content/catalog';
+import { CATALOG, COLLECTIONS, entryPath, indexedLocales } from '@/content/catalog';
 import { hubPath, releasedHubs } from '@/content/hubs';
 import { getArticle, getHubPage } from '@/lib/content';
 import { absoluteUrl } from '@/lib/site';
@@ -23,7 +23,8 @@ const HEADINGS: Record<(typeof COLLECTIONS)[number], string> = {
 
 export function GET() {
     const sections = COLLECTIONS.map((collection) => {
-        const lines = CATALOG.filter((e) => e.collection === collection).map((entry) => {
+        // Only pages search engines are asked to index (content/index-policy.ts).
+        const lines = CATALOG.filter((e) => e.collection === collection && indexedLocales(e).includes('en')).map((entry) => {
             const article = getArticle('en', entry.collection, entry.slug)!;
             return `- [${article.label}](${absoluteUrl(entryPath(entry))}): ${article.description}`;
         });

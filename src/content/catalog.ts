@@ -17,6 +17,7 @@
 import { LOCALES, type Locale } from '../lib/i18n.ts';
 import { EXPANSION_BATCHES } from './expansion.ts';
 import { type Medium, hubPath, releasedHubs } from './hubs.ts';
+import { indexedEditions } from './index-policy.ts';
 import { MUSEUMS, MUSEUMS_RELEASE } from './museums.ts';
 import { ORIGINAL_ARTISTS, ROSTER, type RosterEntry } from './roster.ts';
 import { isReleased, releaseDate } from './waves.ts';
@@ -436,6 +437,11 @@ export function localesOf(entry: Entry): readonly Locale[] {
     return entry.locales ?? LOCALES;
 }
 
+/** The editions of an article search engines are asked to index (index-policy.ts): the rest carry noindex. */
+export function indexedLocales(entry: Entry): readonly Locale[] {
+    return indexedEditions(entryPath(entry), entry.kind, localesOf(entry));
+}
+
 export function isAvailable(entry: Entry, locale: Locale): boolean {
     return localesOf(entry).includes(locale);
 }
@@ -470,24 +476,35 @@ export const STATIC_PAGES: { path: string; index: boolean; updated: string; list
     { path: '/privacy', index: true, updated: LAUNCH },
 ];
 
+type ListedPath = { path: string; updated: string; locales: readonly Locale[] };
+
 /**
- * Every indexable public path, edition-independent, with the editions it
- * exists in: what the sitemap lists. Hubs are dated by their wave's release.
+ * Every public path that may be indexed, edition-independent, with the editions
+ * it exists in. Hubs are dated by their wave's release.
  */
-export function indexablePaths(): { path: string; updated: string; locales: readonly Locale[] }[] {
+function publicPaths(articleLocales: (entry: Entry) => readonly Locale[]): ListedPath[] {
     const pages = STATIC_PAGES.filter((p) => p.index).map((page) => {
         const listed = CATALOG.filter((e) => page.lists?.includes(e.collection)).map((e) => e.updated);
         return { path: page.path, updated: [page.updated, ...listed].sort().at(-1)!, locales: LOCALES };
     });
-    const articles = CATALOG.map((e) => ({ path: entryPath(e), updated: e.updated, locales: localesOf(e) }));
+    const articles = CATALOG.map((e) => ({ path: entryPath(e), updated: e.updated, locales: articleLocales(e) }));
     const hubs = releasedHubs().map((h) => ({ path: hubPath(h), updated: releaseDate(h.wave), locales: h.locales }));
     return [...pages, ...articles, ...hubs];
 }
 
-/** Paths that exist in only some editions; every other page exists in all five. */
+/**
+ * What the sitemap lists: every public path in the editions search engines are
+ * asked to index. A short profile kept out of the index (index-policy.ts) is
+ * left out, or listed only in the editions that keep their place.
+ */
+export function indexablePaths(): ListedPath[] {
+    return publicPaths(indexedLocales).filter((p) => p.locales.length > 0);
+}
+
+/** Paths that exist in only some editions; every other page exists in all five. For the language switcher. */
 export function partialEditions(): Record<string, Locale[]> {
     const partial: Record<string, Locale[]> = {};
-    for (const { path, locales } of indexablePaths()) if (locales.length < LOCALES.length) partial[path] = [...locales];
+    for (const { path, locales } of publicPaths(localesOf)) if (locales.length < LOCALES.length) partial[path] = [...locales];
     return partial;
 }
 

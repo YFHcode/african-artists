@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import { HubView } from '@/components/HubView';
 import { ArticleView, CollectionView, TextPageView } from '@/components/Views';
 import { dictionary } from '@/i18n';
-import { type Collection, entriesIn, entryPath, isAvailable, localesOf } from '@/content/catalog';
+import { type Collection, entriesIn, entryPath, indexedLocales, isAvailable } from '@/content/catalog';
 import {
     COUNTRY_SLUGS,
     type HubKind,
@@ -64,7 +64,10 @@ export function articleRoute(collection: Collection) {
                 description: article.description,
                 article: { published: article.entry.published, modified: article.entry.updated },
                 ogAlt: article.heading,
-                locales: localesOf(article.entry),
+                // Short profiles are kept out of the index (content/index-policy.ts); hreflang
+                // links only the editions that are indexed.
+                noindex: !indexedLocales(article.entry).includes(article.locale),
+                locales: indexedLocales(article.entry),
                 shareCard: true,
             });
         },

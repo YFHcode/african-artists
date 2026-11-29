@@ -9,6 +9,7 @@ import path from 'node:path';
 import { test } from 'node:test';
 
 import { CATALOG, REGIONS, STATIC_PAGES, entryKey, entryPath, indexablePaths, localesOf, regionOf } from '../src/content/catalog.ts';
+import { PROVEN_SHORT_PROFILES } from '../src/content/index-policy.ts';
 import {
     EXPANDED,
     EXPANSION_BATCHES,
@@ -289,7 +290,26 @@ test('every country in the data maps to a code with a region', () => {
 test('the sitemap lists each path once, only in editions that exist', () => {
     const paths = indexablePaths();
     assert.equal(new Set(paths.map((p) => p.path)).size, paths.length);
-    for (const p of paths) assert.ok(p.locales.includes('en'), `${p.path}: no English edition`);
+    for (const p of paths) {
+        assert.ok(p.locales.length > 0, `${p.path}: listed with no edition`);
+        const entry = CATALOG.find((e) => entryPath(e) === p.path);
+        if (entry) for (const l of p.locales) assert.ok(localesOf(entry).includes(l), `${p.path}: ${l} listed but does not exist`);
+    }
+});
+
+test('short profiles stay out of the sitemap, except the editions Search Console shows people clicking', () => {
+    const listed = new Map(indexablePaths().map((p) => [p.path, p.locales]));
+    for (const entry of CATALOG.filter((e) => e.kind === 'short')) {
+        const path = entryPath(entry);
+        const proven = (PROVEN_SHORT_PROFILES[path] ?? []).filter((l) => localesOf(entry).includes(l));
+        assert.deepEqual([...(listed.get(path) ?? [])], proven, path);
+    }
+    for (const path of Object.keys(PROVEN_SHORT_PROFILES)) {
+        assert.ok(CATALOG.some((e) => entryPath(e) === path && e.kind === 'short'), `${path}: not a short profile`);
+    }
+    for (const entry of CATALOG.filter((e) => e.kind !== 'short')) {
+        assert.deepEqual([...listed.get(entryPath(entry))], [...localesOf(entry)], entryPath(entry));
+    }
 });
 
 test('with every wave previewed, roster profiles join the catalog with valid related links', () => {

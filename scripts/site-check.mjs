@@ -117,7 +117,7 @@ if (home.final) notes.push(`Home page served from ${home.final}${home.hops.lengt
 
 // The deployment's own address on vercel.app is a full copy of the site on another
 // host. next.config.ts sends it to the real domain with a 301; Vercel's deployment
-// protection may answer 401 first. Either keeps the copy out of search engines; a
+// protection may answer first, with 401 or a redirect to its login. Either keeps the copy out of search engines; a
 // 200 would not. Only after a deploy: the workflow passes the deployment's address.
 const DEPLOY_URL = process.env.DEPLOY_URL?.replace(/\/+$/, '');
 if (DEPLOY_URL && new URL(DEPLOY_URL).host.endsWith('.vercel.app')) {
@@ -125,7 +125,8 @@ if (DEPLOY_URL && new URL(DEPLOY_URL).host.endsWith('.vercel.app')) {
         const res = await fetch(`${DEPLOY_URL}/artists`, { redirect: 'manual', headers: HEADERS, signal: AbortSignal.timeout(20_000) });
         const location = res.headers.get('location') ?? '';
         if (res.status === 200) failures.push(`${DEPLOY_URL}/artists answers 200: the vercel.app copy of the site is open to search engines`);
-        else if (res.status >= 300 && res.status < 400 && !location.startsWith(SITE)) failures.push(`${DEPLOY_URL}/artists redirects to ${location}, not to ${SITE}`);
+        // A login: Vercel's deployment protection, at vercel.com/sso-api.
+        else if (res.status >= 300 && res.status < 400 && !location.startsWith(SITE) && !location.startsWith('https://vercel.com/sso-api')) failures.push(`${DEPLOY_URL}/artists redirects to ${location}, not to ${SITE}`);
         else notes.push(`vercel.app copy closed: ${new URL(DEPLOY_URL).host} answers ${res.status}${location ? ` → ${location}` : ''}`);
     } catch (err) {
         warnings.push(`${DEPLOY_URL}: no answer (${err.message})`);

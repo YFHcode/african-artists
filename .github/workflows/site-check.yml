@@ -33,3 +33,6 @@ jobs:
 
       - name: Check https://africanartists.com
         run: node scripts/site-check.mjs
+        env:
+          # The deployment's vercel.app address, after a deploy (empty on the daily run).
+          DEPLOY_URL: ${{ github.event.deployment_status.environment_url || github.event.deployment_status.target_url }}

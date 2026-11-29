@@ -19,11 +19,26 @@
 
 import type { Locale } from '../lib/i18n.ts';
 
-/** Short profiles with clicks from Google search before the update (Search Console, 25 Oct–28 Nov 2026). */
+/**
+ * Short profiles with at least one click from Google search, in the editions
+ * that had it (Search Console export, 6 Oct–27 Nov 2026: 19 pages of 14 profiles,
+ * 29 of the site's 132 clicks).
+ */
 export const PROVEN_SHORT_PROFILES: Record<string, readonly Locale[]> = {
+    '/artists/austin-stevens': ['en', 'pt'],
     '/artists/bachir-yelles': ['en'],
+    '/artists/breyten-breytenbach': ['es'],
     '/artists/coert-steynberg': ['en'],
-    '/artists/austin-stevens': ['en'],
+    '/artists/effat-nagy': ['ar'],
+    '/artists/el-seed': ['es'],
+    '/artists/kofi-antubam': ['en'],
+    '/artists/mahjoubi-aherdane': ['ar', 'es'],
+    '/artists/mohamed-maradji': ['ar', 'en', 'fr'],
+    '/artists/mohamed-mrabet': ['en', 'fr'],
+    '/artists/nnenna-okore': ['fr'],
+    '/artists/ntare-mwine': ['en'],
+    '/artists/uche-okeke': ['en'],
+    '/artists/zoubeir-turki': ['es'],
 };
 
 /** The editions of an article we ask search engines to index: all it exists in, or fewer for a short profile. */

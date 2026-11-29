@@ -301,8 +301,9 @@ test('short profiles stay out of the sitemap, except the editions Search Console
     const listed = new Map(indexablePaths().map((p) => [p.path, p.locales]));
     for (const entry of CATALOG.filter((e) => e.kind === 'short')) {
         const path = entryPath(entry);
-        const proven = (PROVEN_SHORT_PROFILES[path] ?? []).filter((l) => localesOf(entry).includes(l));
+        const proven = localesOf(entry).filter((l) => (PROVEN_SHORT_PROFILES[path] ?? []).includes(l));
         assert.deepEqual([...(listed.get(path) ?? [])], proven, path);
+        for (const l of PROVEN_SHORT_PROFILES[path] ?? []) assert.ok(localesOf(entry).includes(l), `${path}: kept in ${l}, which it does not have`);
     }
     for (const path of Object.keys(PROVEN_SHORT_PROFILES)) {
         assert.ok(CATALOG.some((e) => entryPath(e) === path && e.kind === 'short'), `${path}: not a short profile`);

@@ -402,6 +402,19 @@ CATALOG.push({
 const REVISED_FOR_SANKOFA: string[] = ['art-forms/adinkra-symbols', 'art-forms/african-textiles', 'regions/west-africa'];
 for (const e of CATALOG) if (REVISED_FOR_SANKOFA.includes(entryKey(e)) && SANKOFA_RELEASE > e.updated) e.updated = SANKOFA_RELEASE;
 
+/**
+ * Pages rewritten in the depth-over-volume pass after the November 2026 core
+ * update (docs/content-batches.md): sources checked again, new facts, a
+ * timeline, questions. Each rewrite dates its page.
+ */
+const REWRITTEN: Record<string, string> = {
+    'guides/african-women-artists': '2026-11-30',
+};
+for (const e of CATALOG) {
+    const date = REWRITTEN[entryKey(e)];
+    if (date && date > e.updated) e.updated = date;
+}
+
 export const BATCH11_RELEASE = '2026-11-01';
 const REVISED_IN_BATCH_11: string[] = [
     'art-forms/kente-cloth', 'art-forms/adinkra-symbols', 'art-forms/african-masks', 'art-forms/mudcloth', 'art-forms/african-pottery',

@@ -409,6 +409,7 @@ for (const e of CATALOG) if (REVISED_FOR_SANKOFA.includes(entryKey(e)) && SANKOF
  */
 const REWRITTEN: Record<string, string> = {
     'guides/african-women-artists': '2026-11-30',
+    'movements/oshogbo-school': '2026-11-30',
 };
 for (const e of CATALOG) {
     const date = REWRITTEN[entryKey(e)];

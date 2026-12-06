@@ -156,7 +156,7 @@
   },
   "Q108180557": {
    "en": "Ivorian photographer",
-   "fr": "photographe ivorien",
+   "fr": "photographe ivoirien",
    "es": "fotógrafo marfileño",
    "ar": "مصور إيفواري"
   },
@@ -294,7 +294,7 @@
    "ar": "صحفي سوداني"
   },
   "Q115411492": {
-   "en": "Nigerian London-based artist and filmaker"
+   "en": "Nigerian London-based artist and filmmaker"
   },
   "Q115491947": {
    "en": "Nigerian visual artist"
@@ -923,6 +923,12 @@
    "pt": "escultor burquino",
    "ar": "نحات بوركينابيّ"
   },
+  "Q16856840": {
+   "en": "Tanzanian painter",
+   "fr": "peintre tanzanien",
+   "es": "pintor tanzano",
+   "ar": "رسام تنزاني"
+  },
   "Q17084560": {
    "fr": "artiste sud-africain",
    "es": "artista sudafricano",
@@ -1144,6 +1150,13 @@
    "es": "fotógrafa maliense",
    "pt": "fotógrafa maliana",
    "ar": "مصورة مالية"
+  },
+  "Q19957717": {
+   "en": "South African artist",
+   "fr": "artiste sud-africain",
+   "es": "artista sudafricano",
+   "pt": "artista sul-africano",
+   "ar": "فنان جنوب أفريقي"
   },
   "Q19975260": {
    "en": "South African sculptor artist",
@@ -1454,7 +1467,7 @@
   },
   "Q22009224": {
    "en": "Ivorian visual artist and painter",
-   "fr": "peintre ivoirien"
+   "fr": "femme peintre ivoirienne"
   },
   "Q22009687": {
    "en": "Algerian painter and postage stamp designer",
@@ -1629,6 +1642,12 @@
    "en": "Nigerian visual artist, writer, and photographer",
    "fr": "artiste visuel, écrivain et photographe nigérian"
   },
+  "Q25343472": {
+   "en": "South African artist",
+   "fr": "artiste sud-africain",
+   "es": "artista sudafricano",
+   "ar": "فنان جنوب أفريقي"
+  },
   "Q25752173": {
    "en": "South African writer, filmmaker and photographer",
    "fr": "écrivain, cinéaste et photographe sud-africain",
@@ -1743,7 +1762,7 @@
   },
   "Q273343": {
    "en": "Cape Verdean visual artist",
-   "fr": "chanteuse capverdienne",
+   "fr": "artiste et peintre capverdienne",
    "pt": "artista plástica cabo-verdiana",
    "ar": "رسامة من الرأس الأخضر"
   },
@@ -1834,6 +1853,10 @@
    "es": "artista tunecino",
    "ar": "فنان تونسي"
   },
+  "Q2821040": {
+   "en": "Algerian painter and teacher",
+   "fr": "peintre figuratif algérien"
+  },
   "Q2821110": {
    "en": "Algerian painter",
    "fr": "peintre algérien",
@@ -1854,8 +1877,8 @@
    "ar": "مصور مالي"
   },
   "Q2826529": {
-   "en": "Ethiopian poet and painter",
-   "fr": "poète et peintre éthiopien"
+   "en": "Ethiopian painter",
+   "fr": "peintre éthiopien"
   },
   "Q2827531": {
    "en": "Moroccan painter",
@@ -1877,6 +1900,13 @@
    "es": "artista sudafricano",
    "pt": "pintor sul-africano",
    "ar": "فنان جنوب أفريقي"
+  },
+  "Q2836086": {
+   "en": "Algerian painter",
+   "fr": "peintre algérien",
+   "es": "pintor argelino",
+   "pt": "pintor argelino",
+   "ar": "رسام جزائري"
   },
   "Q2837106": {
    "en": "Malian photographer",
@@ -1941,6 +1971,13 @@
    "es": "historietista sudafricano",
    "ar": "فنان قصص مصورة جنوب أفريقي"
   },
+  "Q28598526": {
+   "en": "South African artist",
+   "fr": "artiste sud-africaine",
+   "es": "artista sudafricana",
+   "pt": "artista sul-africana",
+   "ar": "فنانة جنوب أفريقية"
+  },
   "Q28599431": {
    "en": "Angolan photographer",
    "fr": "artiste angolais",
@@ -1998,7 +2035,8 @@
    "en": "Libyan-Canadian photographer",
    "fr": "photographe libyenne et canadienne",
    "es": "fotógrafa canadiense",
-   "pt": "fotógrafa canadiana"
+   "pt": "fotógrafa canadiana",
+   "ar": "فنانة ومصورة فوتوغرافية تُعرف باسم أروى أبوعون"
   },
   "Q28862268": {
    "en": "Namibian photographer",
@@ -2223,6 +2261,13 @@
    "en": "Algerian painter and poet",
    "fr": "peintre et poète algérien",
    "ar": "شاعر ورسام جزائري"
+  },
+  "Q3128130": {
+   "en": "Moroccan artist",
+   "fr": "artiste marocain",
+   "es": "artista marroquí",
+   "pt": "artista marroquino",
+   "ar": "فنان مغربي"
   },
   "Q3131970": {
    "en": "Senegalese sculptor",
@@ -2604,6 +2649,12 @@
    "pt": "pintor tunisino",
    "ar": "رسام تونسي"
   },
+  "Q3574601": {
+   "en": "Algerian painter and sculptor",
+   "fr": "peintre et sculpteur algérienne",
+   "es": "pintora y escultora argelina",
+   "ar": "رسامة ونحاتة جزائرية"
+  },
   "Q3576176": {
    "en": "Algerian visual artist",
    "fr": "artiste plasticienne et vidéaste franco-algérienne"
@@ -2863,6 +2914,13 @@
    "es": "artista etíope",
    "ar": "فنان إثيوبي"
   },
+  "Q4022583": {
+   "en": "Moroccan artist",
+   "fr": "artiste marocain",
+   "es": "artista marroquí",
+   "pt": "artista marroquino",
+   "ar": "فنان مغربي"
+  },
   "Q4023104": {
    "en": "Egyptian photographer and artist",
    "fr": "photographe et artiste égyptien",
@@ -2927,7 +2985,8 @@
   },
   "Q43127314": {
    "en": "French-Algerian painter and designer",
-   "fr": "artiste peintre franco-algérien"
+   "fr": "artiste peintre franco-algérien",
+   "ar": "رسام جزائري"
   },
   "Q43127744": {
    "en": "Tunisian plastic artist",
@@ -3157,6 +3216,10 @@
    "es": "artista ghanés",
    "ar": "فنان غاني"
   },
+  "Q47540385": {
+   "en": "Nigerian-born British-American artist",
+   "fr": "artiste nigériane"
+  },
   "Q4754137": {
    "en": "Zimbabwean sculptor",
    "fr": "sculpteur zimbabwéen",
@@ -3238,6 +3301,13 @@
    "es": "artista nigeriano",
    "ar": "فنان نيجيري"
   },
+  "Q4880236": {
+   "en": "South African Multimedia Artist",
+   "fr": "artiste sud-africain",
+   "es": "artista sudafricano",
+   "pt": "artista sul-africano",
+   "ar": "فنانة متعددة من جنوب افريقيا"
+  },
   "Q4885605": {
    "en": "Nigerian artist",
    "fr": "peintre nigérian",
@@ -3278,6 +3348,13 @@
    "es": "escultora sudafricana",
    "pt": "escultora sul-africana",
    "ar": "نحاتة جنوب أفريقية"
+  },
+  "Q4898599": {
+   "en": "South African artist",
+   "fr": "artiste sud-africaine",
+   "es": "artista sudafricana",
+   "pt": "artista sul-africana",
+   "ar": "فنانة جنوب أفريقية"
   },
   "Q4934861": {
    "en": "South African artist",
@@ -3359,6 +3436,13 @@
    "es": "artista británico",
    "ar": "فنان بريطاني"
   },
+  "Q5056120": {
+   "en": "South African artist",
+   "fr": "artiste sud-africaine",
+   "es": "artista sudafricana",
+   "pt": "artista sul-africana",
+   "ar": "فنانة جنوب أفريقية"
+  },
   "Q5056172": {
    "en": "South African artist",
    "fr": "artiste sud-africain",
@@ -3432,6 +3516,12 @@
    "pt": "pintora nigeriana",
    "ar": "نحاتة نيجيرية"
   },
+  "Q51031523": {
+   "en": "Nigerian author, novelist, poet, multi-artist, and video artist",
+   "fr": "écrivaine nigériane",
+   "es": "Escritora y videoartista nigeriana",
+   "pt": "escritor(a) e video-artista nigeriano(a)"
+  },
   "Q5111617": {
    "en": "South African artist",
    "fr": "artiste sud-africain",
@@ -3496,9 +3586,6 @@
   },
   "Q5213449": {
    "en": "Kenyan photojournalist, artist and activist"
-  },
-  "Q52150752": {
-   "en": "Irish-born South African artist"
   },
   "Q52203720": {
    "en": "Ghanaian sculptor",
@@ -4169,6 +4256,13 @@
    "es": "artista ghanés",
    "ar": "فنان غاني"
   },
+  "Q6193085": {
+   "en": "South African visual artist",
+   "fr": "artiste visuelle sud-africaine",
+   "es": "artista sudafricana",
+   "pt": "artista sul-africana",
+   "ar": "فنانة جنوب أفريقية"
+  },
   "Q61964201": {
    "en": "Beninese-French photojournalist",
    "fr": "journaliste, photographe, bénino-française"
@@ -4385,6 +4479,13 @@
    "fr": "artiste nigérien",
    "es": "artista nigeriano",
    "ar": "فنان نيجيري"
+  },
+  "Q6523529": {
+   "en": "Nigerian contemporary artist living/working in London/England"
+  },
+  "Q65304460": {
+   "en": "South African contemporary artist",
+   "fr": "artiste sud-africain"
   },
   "Q6552650": {
    "en": "Jamaican writer, poet and visual artist",

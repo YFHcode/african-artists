@@ -250,10 +250,19 @@
   },
   "Q1323876": {
    "slug": "el-anatsui",
-   "portrait": null,
+   "portrait": {
+    "src": "/images/artists/el-anatsui-portrait.webp",
+    "width": 419,
+    "height": 559,
+    "file": "El Anatsui at US Embassy Ghana (cropped).jpg",
+    "author": "U.S. Embassy Ghana",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "page": "https://commons.wikimedia.org/wiki/File:El_Anatsui_at_US_Embassy_Ghana_(cropped).jpg"
+   },
    "works": [
     {
-     "src": "/images/artists/el-anatsui-p18.webp",
+     "src": "/images/artists/el-anatsui-q62412856.webp",
      "width": 500,
      "height": 334,
      "file": "El Anatsui - Man's Cloth.jpg",
@@ -261,11 +270,11 @@
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
      "page": "https://commons.wikimedia.org/wiki/File:El_Anatsui_-_Man%27s_Cloth.jpg",
-     "qid": "P18",
+     "qid": "Q62412856",
      "title": {
       "en": "Man's Cloth"
      },
-     "year": null
+     "year": 2001
     }
    ]
   },
@@ -518,13 +527,13 @@
    "slug": "ladi-kwali",
    "portrait": {
     "src": "/images/artists/ladi-kwali-portrait.webp",
-    "width": 388,
-    "height": 647,
-    "file": "Image from page 179 of Bulletin (1966-1972) b2.jpg",
-    "author": "Internet Archive Book Images",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Image_from_page_179_of_Bulletin_(1966-1972)_b2.jpg"
+    "width": 500,
+    "height": 676,
+    "file": "Ladi Kwali (The Daily Tar Heel, 1972).jpg",
+    "author": "Staff photo by Leslie Todd",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "page": "https://commons.wikimedia.org/wiki/File:Ladi_Kwali_(The_Daily_Tar_Heel,_1972).jpg"
    },
    "works": []
   },
@@ -686,20 +695,6 @@
    },
    "works": []
   },
-  "Q781717": {
-   "slug": "malick-sidibe",
-   "portrait": {
-    "src": "/images/artists/malick-sidibe-portrait.webp",
-    "width": 500,
-    "height": 750,
-    "file": "Karim Sidibé.jpg",
-    "author": "Mark Fischer",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Karim_Sidib%C3%A9.jpg"
-   },
-   "works": []
-  },
   "Q260617": {
    "slug": "marlene-dumas",
    "portrait": {
@@ -833,7 +828,7 @@
     {
      "src": "/images/artists/ousmane-sow-q120986206.webp",
      "width": 500,
-     "height": 666,
+     "height": 667,
      "file": "L'Immigré by Ousmane Sow-IMG 3040.JPG",
      "author": "Rama",
      "license": "CC BY-SA 3.0 fr",
@@ -848,20 +843,6 @@
      "year": 2007
     }
    ]
-  },
-  "Q1514491": {
-   "slug": "peter-magubane",
-   "portrait": {
-    "src": "/images/artists/peter-magubane-portrait.webp",
-    "width": 500,
-    "height": 354,
-    "file": "2023-01-03 Peter-Magubane.jpg",
-    "author": "University of Cape Town News",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:2023-01-03_Peter-Magubane.jpg"
-   },
-   "works": []
   },
   "Q3415851": {
    "slug": "rabah-driassa",

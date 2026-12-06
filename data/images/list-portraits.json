@@ -361,6 +361,16 @@
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "page": "https://commons.wikimedia.org/wiki/File:Moses_Sawasawa.jpg"
   },
+  "Q1323876": {
+   "src": "/images/list/q1323876.webp",
+   "width": 120,
+   "height": 160,
+   "file": "El Anatsui at US Embassy Ghana (cropped).jpg",
+   "author": "U.S. Embassy Ghana",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:El_Anatsui_at_US_Embassy_Ghana_(cropped).jpg"
+  },
   "Q13499428": {
    "src": "/images/list/q13499428.webp",
    "width": 120,
@@ -421,16 +431,6 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "page": "https://commons.wikimedia.org/wiki/File:George_Lilanga_insieme_all%27opera_Banana_guarda_ho_l%27acquolina_in_bocca.jpg"
   },
-  "Q1514491": {
-   "src": "/images/list/q1514491.webp",
-   "width": 120,
-   "height": 85,
-   "file": "2023-01-03 Peter-Magubane.jpg",
-   "author": "University of Cape Town News",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:2023-01-03_Peter-Magubane.jpg"
-  },
   "Q15441858": {
    "src": "/images/list/q15441858.webp",
    "width": 120,
@@ -454,12 +454,12 @@
   "Q16010963": {
    "src": "/images/list/q16010963.webp",
    "width": 120,
-   "height": 200,
-   "file": "Image from page 179 of Bulletin (1966-1972) b2.jpg",
-   "author": "Internet Archive Book Images",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "page": "https://commons.wikimedia.org/wiki/File:Image_from_page_179_of_Bulletin_(1966-1972)_b2.jpg"
+   "height": 162,
+   "file": "Ladi Kwali (The Daily Tar Heel, 1972).jpg",
+   "author": "Staff photo by Leslie Todd",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Ladi_Kwali_(The_Daily_Tar_Heel,_1972).jpg"
   },
   "Q16014885": {
    "src": "/images/list/q16014885.webp",
@@ -1081,6 +1081,16 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "page": "https://commons.wikimedia.org/wiki/File:VICTOR-EHIKHAMENOR-9993.jpg"
   },
+  "Q25343472": {
+   "src": "/images/list/q25343472.webp",
+   "width": 120,
+   "height": 122,
+   "file": "Moses Tladi.jpg",
+   "author": "www.nationalartsfestival.co.za",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Moses_Tladi.jpg"
+  },
   "Q25999443": {
    "src": "/images/list/q25999443.webp",
    "width": 120,
@@ -1180,6 +1190,16 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Abdoulaye_KONATE.jpg"
+  },
+  "Q2836086": {
+   "src": "/images/list/q2836086.webp",
+   "width": 120,
+   "height": 181,
+   "file": "Ali Ali khodja (cropped).jpg",
+   "author": "Anonymous Unknown author",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Ali_Ali_khodja_(cropped).jpg"
   },
   "Q2845327": {
    "src": "/images/list/q2845327.webp",
@@ -1380,6 +1400,16 @@
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Hamid_Tibouchi,_1997.jpg"
+  },
+  "Q3128130": {
+   "src": "/images/list/q3128130.webp",
+   "width": 120,
+   "height": 67,
+   "file": "Hassan Darsi.jpg",
+   "author": "Marie Sardi",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hassan_Darsi.jpg"
   },
   "Q3131970": {
    "src": "/images/list/q3131970.webp",
@@ -2131,6 +2161,16 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
    "page": "https://commons.wikimedia.org/wiki/File:Kudjo_Affutu_2007.Foto_Regula_Tschumi.JPG"
   },
+  "Q51031523": {
+   "src": "/images/list/q51031523.webp",
+   "width": 120,
+   "height": 140,
+   "file": "Akwaeke Emezi (cropped).png",
+   "author": "National Book Foundation",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Akwaeke_Emezi_(cropped).png"
+  },
   "Q5111617": {
    "src": "/images/list/q5111617.webp",
    "width": 120,
@@ -2320,16 +2360,6 @@
    "license": "Public domain",
    "licenseUrl": null,
    "page": "https://commons.wikimedia.org/wiki/File:Gabriel_de_Jongh01a.jpg"
-  },
-  "Q55180674": {
-   "src": "/images/list/q55180674.webp",
-   "width": 120,
-   "height": 80,
-   "file": "Sonia Kacem.jpg",
-   "author": "Gian Marco Castelberg",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Sonia_Kacem.jpg"
   },
   "Q5521555": {
    "src": "/images/list/q5521555.webp",
@@ -2661,6 +2691,16 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Lemi_Ghariokwu.jpg"
   },
+  "Q6523529": {
+   "src": "/images/list/q6523529.webp",
+   "width": 120,
+   "height": 172,
+   "file": "Leo Asemota exhibition booklet cover.jpg",
+   "author": "New art Exchange",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Leo_Asemota_exhibition_booklet_cover.jpg"
+  },
   "Q6552650": {
    "src": "/images/list/q6552650.webp",
    "width": 120,
@@ -2940,16 +2980,6 @@
    "license": "CC BY 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Mohamed_Melehi,_Le360_-_May_4,_2019.jpg"
-  },
-  "Q781717": {
-   "src": "/images/list/q781717.webp",
-   "width": 120,
-   "height": 180,
-   "file": "Karim Sidibé.jpg",
-   "author": "Mark Fischer",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Karim_Sidib%C3%A9.jpg"
   },
   "Q78620402": {
    "src": "/images/list/q78620402.webp",
